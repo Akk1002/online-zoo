@@ -1,0 +1,824 @@
+.hero {
+  position: relative;
+  min-height: 600px;
+  background-image: url('../../assets/images/panda_bg.png');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-color: #ddd;
+}
+
+.hero__overlay {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+}
+
+.hero__overlay::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(to right, #ffffff 30%, rgba(255, 255, 255, 0) 100%);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+  padding: 80px 0;
+}
+
+.hero__title {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--color-teal);
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero__text {
+  font-size: 15px;
+  color: var(--color-text-dark);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.welcome {
+  padding: 80px 0;
+}
+
+.welcome__row {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.welcome__row:last-child {
+  margin-bottom: 0;
+}
+
+.welcome__row--reverse {
+  flex-direction: row-reverse;
+}
+
+.welcome__text {
+  flex: 1;
+}
+
+.welcome__text p {
+  color: var(--color-text-gray);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.welcome__image {
+  flex: 1;
+  max-width: 400px;
+}
+
+
+.welcome__img-placeholder {
+  width: 100%;
+  height: 280px;
+  border-radius: 8px;
+  background:
+  url('../../assets/images/weolcome_online_zov.png') center/contain no-repeat,
+  linear-gradient(135deg, #4a8c3f, #2d6b25 50%, #8B4513);
+  position: relative;
+  overflow: hidden;
+}
+
+
+.welcome__img-placeholder::after {
+  content: 'Welcome to Online ZOO';
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.welcome__img-placeholder--eagles {
+  background: linear-gradient(135deg, #5a7a4a, #3d5a30 50%, #7a9a6a);
+  background-image: url('../../assets/images/bald_eagle.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome__img-placeholder--eagles::after {
+  content: 'Bald Eagles';
+}
+
+.donation-bar {
+  background-color: var(--color-dark-section);
+  padding: 40px 0;
+}
+
+.donation-bar__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.donation-bar__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-white);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.donation-bar__text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13px;
+}
+
+.donation-bar__action {
+  text-align: left;
+  flex-shrink: 0;
+}
+
+.donation-bar__label {
+  display: block;
+  color: var(--color-white);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.donation-bar__btn {
+  background-color: var(--color-dark-section);
+  color: var(--color-white);
+  border-radius: 0;
+  border: 2px solid var(--color-white);
+  padding: 10px;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+  overflow: hidden;
+}
+
+.donation-bar__btn-text {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+}
+
+.donation-bar__btn-arrow {
+  background-color: var(--color-orange);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+}
+
+.donation-bar__btn-arrow svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--color-white);
+}
+
+.donation-bar__btn:hover {
+  opacity: 0.9;
+}
+
+.pets {
+  padding: 80px 0;
+}
+
+.pets__slider {
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.pets__track {
+  display: grid;
+  grid-template-rows: auto auto;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 60px) / 3.5);
+  gap: 20px;
+  transition: transform 0.5s ease;
+}
+
+.pet-card {
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--color-white);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  display: block;
+  min-width: 0;
+}
+
+.pet-card:hover {
+  transform: translateY(-4px);
+}
+
+.pet-card__image {
+  height: 220px;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.pet-card__image--panda {
+  background: url('../../assets/images/pets_panda.png') center/cover no-repeat;
+}
+
+.pet-card__image--lemur {
+  background: url('../../assets/images/pets_lemur.png') center/cover no-repeat;
+}
+
+.pet-card__image--gorilla {
+  background: url('../../assets/images/pets_gorilla.png') center/cover no-repeat;
+}
+
+.pet-card__image--baldeagle {
+  background: url('../../assets/images/care_bald_eagle.png') center/cover no-repeat;
+}
+
+.pet-card__image--koala {
+  background: url('../../assets/images/pets_koala.png') center/cover no-repeat;
+}
+
+.pet-card__image--lion {
+  background: url('../../assets/images/pets_lion.png') center/cover no-repeat;
+}
+
+.pet-card__image--alligator {
+  background: url('../../assets/images/pets_croco.png') center/cover no-repeat;
+}
+
+.pet-card__image--tiger {
+  background: url('../../assets/images/pets_tiger.png') center/cover no-repeat;
+}
+
+.pet-card__name-tag {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  background-color: var(--color-teal);
+  color: var(--color-white);
+  padding: 4px 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pet-card__info {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.95));
+  padding: 16px;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.pet-card__desc {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.pet-card__link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-teal);
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+.pet-card__link:hover {
+  color: var(--color-orange);
+}
+
+.pets__actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.pay-feed {
+  background-color: var(--color-dark-section);
+  padding: 80px 0;
+  color: var(--color-white);
+}
+
+.pay-feed__steps {
+  margin-top: 50px;
+}
+
+.pay-feed__step {
+  margin-bottom: 50px;
+}
+
+.pay-feed__number {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+}
+
+.pay-feed__step-content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.pay-feed__step-image {
+  width: 260px;
+  height: 200px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.pay-feed__step-image--chimp {
+  background: url('../../assets/images/chimp-1.png') center/cover no-repeat;
+}
+
+.pay-feed__step-image--bananas {
+  background: url('../../assets/images/banana.png') center/cover no-repeat;
+}
+
+.pay-feed__step-image--fruit {
+  background: url('../../assets/images/chimp-2.png') center/cover no-repeat;
+}
+
+.pay-feed__step-text {
+  flex: 1;
+}
+
+.pay-feed__step-icon {
+  margin-bottom: 12px;
+}
+
+.pay-feed__step-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.pay-feed__step-text p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pay-feed__actions {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.testimonials {
+   background:
+    linear-gradient(
+      to bottom,
+        var(--color-dark-section) 0%,
+      rgba(42, 20, 88, 0.9) 30%,
+      rgba(42, 20, 88, 0.6) 60%,
+      rgba(42, 20, 88, 0.2) 80%,
+      transparent 100%
+    ),
+    url('../../assets/images/panda.png') center/cover no-repeat;
+  padding: 80px 0;
+  color: var(--color-white);
+}
+
+.testimonials__layout {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.testimonials__intro {
+  flex: 0 0 260px;
+}
+
+.testimonials__intro-text {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin-top: 16px;
+}
+
+.testimonials__slider {
+  flex: 1;
+  overflow: hidden;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.testimonial-card {
+  background-color: var(--color-white);
+  border-radius: 8px;
+  padding: 24px;
+  transition: transform 0.3s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-4px);
+}
+
+.testimonial-card__quote {
+  margin-bottom: 12px;
+}
+
+.testimonial-card__location {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.testimonial-card__text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-dark-section);
+  margin-bottom: 16px;
+}
+
+.testimonial-card__author {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-dark-section);
+}
+
+.testimonials__arrows {
+  margin-top: 30px;
+}
+
+.testimonials__actions {
+  margin-top: 20px;
+}
+
+.care {
+  padding: 80px 0;
+}
+
+.care__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.care__card--large {
+  grid-column: span 2;
+}
+
+.care__card {
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--color-text-dark);
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.care__card:hover {
+  transform: translateY(-4px);
+}
+
+.care__card--image-only {
+  cursor: default;
+}
+
+.care__card--image-only:hover {
+  transform: none;
+}
+
+.care__card-image {
+  width: 100%;
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+}
+
+.care__card--large .care__card-image {
+  height: 100%;
+  min-height: 380px;
+}
+
+.care__card-image--koala {
+  background: url('../../assets/images/care_koala.png') center/cover no-repeat, linear-gradient(135deg, #5a5a5a, #3a4a3a 50%, #7a8a6a);
+}
+
+.care__card-image--panda-cake {
+  background: url('../../assets/images/care_panda.png') center/cover no-repeat, linear-gradient(135deg, #2a3a2a, #4a5a3a 50%, #3a5a2a);
+}
+
+.care__card-image--tiger {
+  background: url('../../assets/images/care_tiger.png') center/cover no-repeat,linear-gradient(135deg, #aa6a1a, #7a4a0a 50%, #cc8a2a);
+}
+
+.care__card-image--lemur {
+  background: url('../../assets/images/care_lemur.png') center/cover no-repeat, linear-gradient(135deg, #3a3a2a, #5a5a3a 50%, #8a8a5a);
+}
+
+.care__card-image--eagle {
+  background: url('../../assets/images/care_bald_eagle.png') center/cover no-repeat, linear-gradient(135deg, #4a3a2a, #6a5a3a 50%, #5a6a4a);
+}
+
+.care__card-info {
+  padding: 20px 16px;
+  text-align: center;
+  background-color: var(--color-dark-section);
+  color: var(--color-white);
+  min-height: 150px;
+}
+
+.care__card-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 16px;
+}
+
+.care__card-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-orange);
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+.care__card:hover .care__card-link {
+  color: var(--color-orange-hover);
+}
+
+.care__dots {
+  display: none;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.care__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--color-text-dark);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+.care__dot--active {
+  background: var(--color-text-dark);
+}
+
+.care__actions {
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .hero__title {
+    font-size: 42px;
+  }
+
+  .hero__overlay::before {
+    background: linear-gradient(to right, #fff 30%, transparent 70%);
+  }
+
+  .welcome__row {
+    gap: 40px;
+  }
+
+  .welcome__image {
+    max-width: 350px;
+  }
+
+  .pets__track {
+    grid-auto-columns: calc((100% - 40px) / 3);
+  }
+
+  .care__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .care__card--large {
+    grid-column: 1 / -1;
+  }
+
+  .care__card--large .care__card-image {
+    min-height: 280px;
+  }
+
+  .donation-bar__title {
+    font-size: 22px;
+  }
+
+  .testimonials__layout {
+    flex-direction: column;
+  }
+
+  .testimonials__intro {
+    flex: none;
+  }
+
+  .pay-feed__step-content {
+    gap: 30px;
+  }
+
+  .pay-feed__step-image {
+    width: 220px;
+    height: 170px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 400px;
+  }
+
+  .hero__overlay {
+    min-height: 400px;
+  }
+
+  .hero__overlay::before {
+    width: 100%;
+  }
+
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .hero__content {
+    padding: 40px 0;
+  }
+
+  .hero {
+    background-position: center center;
+  }
+
+  .welcome {
+    padding: 50px 0;
+  }
+
+  .welcome__row {
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+
+  .welcome__row--reverse {
+    flex-direction: column;
+  }
+
+  .welcome__image {
+    max-width: 100%;
+  }
+
+  .section-title--left {
+    text-align: center;
+  }
+
+  .welcome__text p {
+    text-align: center;
+  }
+
+  .donation-bar__content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .donation-bar__action {
+    text-align: center;
+  }
+
+  .pets__track {
+    grid-auto-columns: calc((100% - 20px) / 1.5);
+    grid-template-rows: auto;
+    grid-auto-flow: row;
+  }
+
+  .pay-feed__step-content {
+    flex-direction: column;
+  }
+
+  .pay-feed__step-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .care__grid {
+    display: flex;
+    overflow: hidden;
+    transition: none;
+  }
+
+  .care__card {
+    flex: 0 0 100%;
+    display: flex;
+    min-width: 0;
+  }
+
+  .care__card--image-only {
+    display: none;
+  }
+
+  .care__card-image {
+    width: 50%;
+    height: auto;
+    min-height: 200px;
+    flex-shrink: 0;
+  }
+
+  .care__card-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    padding: 16px;
+  }
+
+  .care__dots {
+    display: flex;
+  }
+
+  .pay-feed,
+  .testimonials,
+  .care,
+  .pets {
+    padding: 50px 0;
+  }
+
+  .popup {
+    padding: 24px;
+    width: 95%;
+  }
+
+  .popup__amounts {
+    justify-content: center;
+  }
+
+  .popup__field-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 320px) {
+  .hero__title {
+    font-size: 24px;
+  }
+
+  .hero__text {
+    font-size: 13px;
+  }
+
+  .donation-bar__title {
+    font-size: 18px;
+  }
+
+  .pets__track {
+    grid-auto-columns: 100%;
+    grid-template-rows: auto;
+    grid-auto-flow: row;
+  }
+
+  .pay-feed__step-title {
+    font-size: 18px;
+  }
+
+  .popup__amount-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}
+

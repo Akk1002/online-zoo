@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Zoo — Live Cams</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="../landing/index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <image href="../../assets/icons/Logo.svg" width="36" height="36" />
+        </svg>
+      </a>
+
+    <div class="nav_right">
+
+      <nav class="nav" aria-label="Main navigation" id="mainNav">
+        <ul class="nav__list">
+          <li><a href="../landing/index.html" class="nav__link">About</a></li>
+          <li><a href="../map/index.html" class="nav__link">Map</a></li>
+          <li><a href="index.html" class="nav__link nav__link--active">Zoos</a></li>
+          <li><a href="../contact/index.html" class="nav__link">Contact Us</a></li>
+          <li><a href="#" class="nav__link">Design</a></li>
+        </ul>
+      </nav>
+      
+      <div class="social-icons header-social">
+        <a href="https://www.youtube.com/" class="social-icon social-icon--youtube" aria-label="YouTube">
+          <svg viewBox="0 0 24 24">
+            <path
+            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/" class="social-icon social-icon--instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24">
+            <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/" class="social-icon social-icon--facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24">
+            <path
+            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <h1 class="visually-hidden">Online Zoo</h1>
+
+  <main>
+    <section class="live-cams">
+      <div class="live-cams__wrapper">
+
+        <aside class="side-panel" id="sidePanel">
+          <ul class="side-panel__list">
+            <li class="side-panel__item" data-animal="panda">
+              <div class="side-panel__icon">
+                <img src="../../assets/icons/Panda.svg" alt="Panda" class="side-panel__icon-svg">
+              </div>
+              <span class="side-panel__text">Watch live from China's  Panda Center </span>
+            </li>
+            <li class="side-panel__item" data-animal="eagle">
+              <div class="side-panel__icon">
+                <img src="../../assets/icons/Eagle.svg" alt="Eagle" class="side-panel__icon-svg">
+              </div>
+              <span class="side-panel__text">The Bald Eagles Nest from West End cam</span>
+            </li>
+            <li class="side-panel__item" data-animal="gorilla">
+              <div class="side-panel__icon">
+                <img src="../../assets/icons/Gorilla.svg" alt="Gorilla" class="side-panel__icon-svg">
+              </div>
+              <span class="side-panel__text">Live from Gorilla Forest Corridor habitat cam</span>
+            </li>
+            <li class="side-panel__item" data-animal="lemur">
+              <div class="side-panel__icon">
+                <img src="../../assets/icons/Lemur.svg" alt="Lemur" class="side-panel__icon-svg">
+              </div>
+              <span class="side-panel__text">Lemurs play in Madagascar, Lemuria Land</span>
+            </li>
+          </ul>
+        </aside>
+
+        <div class="live-cams__content">
+          <div class="container">
+            <div class="animal-info" id="animalInfo">
+              <h2 class="section-title animal-info__name" id="animalName">live panda cams</h2>
+            </div>
+
+            <div class="video-main" id="videoMain">
+              <div class="video-main__player" id="mainPlayer">
+                <div class="video-main__placeholder">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <circle cx="40" cy="40" r="38" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2" />
+                    <polygon points="32,22 62,40 32,58" fill="white" />
+                  </svg>
+                  <p>Click to watch live cam</p>
+                </div>
+              </div>
+              <div class="video-main__actions">
+                <button type="button" class="btn btn--orange" id="zoosDonateBtn">
+                  Donate Now
+                  <svg class="btn-arrow" viewBox="0 0 20 20">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="more-views">
+              <h3 class="more-views__title">More Live Views</h3>
+              <div class="more-views__slider">
+                <button type="button" class="slider-arrow more-views-prev" aria-label="Previous">
+                  <svg viewBox="0 0 16 16">
+                    <path d="M12 8H4M8 4l-4 4 4 4" />
+                  </svg>
+                </button>
+                <div class="more-views__track" id="moreViewsTrack">
+                  <div class="more-views__item more-views__item--active" data-cam="1">
+                    <div class="more-views__thumb more-views__thumb--1"></div>
+                    <span>Cam 1</span>
+                  </div>
+                  <div class="more-views__item" data-cam="2">
+                    <div class="more-views__thumb more-views__thumb--2"></div>
+                    <span>Cam 2</span>
+                  </div>
+                  <div class="more-views__item" data-cam="3">
+                    <div class="more-views__thumb more-views__thumb--3"></div>
+                    <span>Cam 3</span>
+                  </div>
+                </div>
+                <button type="button" class="slider-arrow more-views-next" aria-label="Next">
+                  <svg viewBox="0 0 16 16">
+                    <path d="M4 8h8M8 4l4 4-4 4" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="zoos-pay-feed">
+      <div class="container">
+        <div class="zoos-pay-feed__content">
+          <div class="zoos-pay-feed__info">
+            <h2 class="section-title section-title--left">Your Donation Makes a Difference!</h2>
+            <p>The Online Zoo's animal webcams are some of the most famous on the Internet. Tune in to watch your
+              favourite animals — live, 24/7.</p>
+          </div>
+          <div class="zoos-pay-feed__action">
+            <span class="zoos-pay-feed__label">Quick Donate</span>
+            <button type="button" class="btn btn--dark zoos-pay-feed__btn">
+              $ Donation Amount
+              <svg class="btn-arrow" viewBox="0 0 20 20">
+                <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="did-you-know">
+      <div class="container">
+        <div class="did-you-know__card">
+          <h2 class="section-title section-title--left">Did You Know?</h2>
+          <div class="did-you-know__content" id="didYouKnowContent">
+            <div class="did-you-know__text">
+              <p id="didYouKnowDesc">Pandas are often seen eating in a relaxed sitting posture, with their hind legs stretched out before them. They may appear sedentary, but they are skilled tree-climbers and efficient swimmers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__logos">
+          <a href="../landing/index.html" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/Logo.svg" width="36" height="36" />
+            </svg>
+          </a>
+          <a href="#" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/Yem_Digital.svg" width="36" height="36" />
+            </svg>
+          </a>
+          <a href="#" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/rs_school_js_logo.svg" width="36" height="36" />
+            </svg>
+          </a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="nav__list">
+            <div><a href="../landing/index.html" class="nav__link">About</a></div>
+            <div><a href="../map/index.html" class="nav__link">Map</a></div>
+            <div><a href="index.html" class="nav__link">Zoos</a></div>
+            <div><a href="../contact/index.html" class="nav__link">Contact Us</a></div>
+          </div>
+        </nav>
+
+        <a href="#" class="btn btn--outlined-white footer__donate-btn">
+          Donate for Volunteers
+          <svg class="btn-arrow" viewBox="0 0 20 20">
+            <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="copyright">© 2021 DinaK&nbsp;&nbsp;&nbsp;&nbsp;© Yem Digital&nbsp;&nbsp;&nbsp;&nbsp;© RSSchool</p>
+        <div class="social-icons">
+          <a href="https://www.youtube.com/" class="social-icon social-icon--youtube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-icon social-icon--instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/" class="social-icon social-icon--facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

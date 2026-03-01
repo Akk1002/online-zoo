@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Zoo — Watch Your Favorite Animal Online</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <image href="../../assets/icons/Logo.svg" width="36" height="36" />
+        </svg>
+      </a>
+
+      <div class="nav_right">
+        <nav class="nav" aria-label="Main navigation" id="mainNav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link nav__link--active">About</a></li>
+            <li><a href="../map/index.html" class="nav__link">Map</a></li>
+            <li><a href="../zoos/index.html" class="nav__link">Zoos</a></li>
+            <li><a href="../contact/index.html" class="nav__link">Contact Us</a></li>
+            <li><a href="#" class="nav__link">Design</a></li>
+          </ul>
+        </nav>
+        
+        <div class="social-icons header-social">
+          <a href="https://www.youtube.com/" class="social-icon social-icon--youtube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24">
+              <path
+              d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-icon social-icon--instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/" class="social-icon social-icon--facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24">
+              <path
+              d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <h1 class="visually-hidden">Online Zoo</h1>
+
+  <main>
+    <section class="hero">
+      <div class="hero__overlay">
+        <div class="container">
+          <div class="hero__content">
+            <h2 class="hero__title">Watch Your<br>Favorite Animal<br>Online</h2>
+            <p class="hero__text">Explore the exciting and mysterious world of wild animals in a natural setting without
+              leaving your home.</p>
+            <a href="../zoos/index.html" class="btn btn--orange btn--rect hero__btn">
+              View Live Cam
+              <svg class="btn-arrow" viewBox="0 0 20 20">
+                <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="welcome">
+      <div class="container">
+        <div class="welcome__row">
+          <div class="welcome__text">
+            <h2 class="section-title section-title--left">Welcome to the<br>Online Zoo!</h2>
+            <p>On our website, using live webcams, fans of all ages can observe various animals. Among them, are Giant
+              pandas, eagles, alligators, forest gorillas, African lions, and others. It is the whole natural world in
+              real time in front of our cameras. We hope you will enjoy watching closely and explore animals' behavior
+              and habitats! Note: if animals are not always in view on cameras, so please check back if you don't see
+              anything.</p>
+          </div>
+          <div class="welcome__image">
+            <div class="welcome__img-placeholder"></div>
+          </div>
+        </div>
+        <div class="welcome__row welcome__row--reverse">
+          <div class="welcome__text">
+            <h2 class="section-title section-title--left">How We Work</h2>
+            <p>Online Zoo is a nonprofit committed to inspiring awareness and preservation of nature and wild animals in
+              our zoo and worldwide. Every day, our important work is to safeguard the health and wellness of the
+              animals. To continue these efforts, we need your help. We're so grateful to our numerous supporters. All
+              donations, large and small, go a long way to the conservation efforts of our pets.</p>
+            </div>
+            <div class="welcome__image">
+              <div class="welcome__img-placeholder welcome__img-placeholder--eagles"></div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="donation-bar">
+      <div class="container">
+        <div class="donation-bar__content">
+          <div class="donation-bar__info">
+            <h2 class="donation-bar__title">Your Donation Makes a Difference!</h2>
+            <p class="donation-bar__text">The Online Zoo's animal webcams are some of the most famous on the Internet.
+              Tune in to watch your favourite animals — live, 24/7.</p>
+          </div>
+          <div class="donation-bar__action">
+            <span class="donation-bar__label">Quick Donate</span>
+            <button type="button" class="btn btn--dark donation-bar__btn" id="donationBarBtn">
+              $ Donation Amount
+              <svg class="btn-arrow" viewBox="0 0 20 20">
+                <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pets">
+      <div class="container">
+        <h2 class="section-title">Meet Some of Our Pets</h2>
+        <p class="section-subtitle">Do you have a special place in your heart for animals? Who are your favorites?
+          Perhaps you'd like to donate to special ones or all our pets? We think it's important for you to choose how
+          your donation is used.</p>
+
+        <div class="slider-arrows">
+          <button type="button" class="slider-arrow pets-prev" aria-label="Previous">
+            <svg viewBox="0 0 16 16">
+              <path d="M12 8H4M8 4l-4 4 4 4" />
+            </svg>
+          </button>
+          <button type="button" class="slider-arrow pets-next" aria-label="Next">
+            <svg viewBox="0 0 16 16">
+              <path d="M4 8h8M8 4l4 4-4 4" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="pets__slider">
+          <div class="pets__track">
+            <a href="../zoos/index.html?animal=panda" class="pet-card">
+              <div class="pet-card__image pet-card__image--panda"><span class="pet-card__name-tag">Lucas</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Giant Panda</h3>
+                <p class="pet-card__desc">Native to central China, giant pandas have come to symbolize vulnerable
+                  species.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=eagle" class="pet-card">
+              <div class="pet-card__image pet-card__image--baldeagle"><span class="pet-card__name-tag">Sam &amp;
+                  Lora</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">West End Bald Eagles</h3>
+                <p class="pet-card__desc">Pair of eagle parents lay and protect eggs, feed their chicks and teach them
+                  to hunt and fly.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=lemur" class="pet-card">
+              <div class="pet-card__image pet-card__image--lemur"><span class="pet-card__name-tag">Andy</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Madagascaran Lemur</h3>
+                <p class="pet-card__desc">Lemurs are considered the world's most endangered group of mammals.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=koala" class="pet-card">
+              <div class="pet-card__image pet-card__image--koala"><span class="pet-card__name-tag">Liz</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Australian Koala</h3>
+                <p class="pet-card__desc">The elevated walkways bring you to eye level with the koalas as they perch in
+                  their forest.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=gorilla" class="pet-card">
+              <div class="pet-card__image pet-card__image--gorilla"><span class="pet-card__name-tag">Glen</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Gorilla in Congo</h3>
+                <p class="pet-card__desc">Variety of areas very important for the healthy life of gorillas and his
+                  plenty of babies.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=lion" class="pet-card">
+              <div class="pet-card__image pet-card__image--lion"><span class="pet-card__name-tag">Shake</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">African Lion</h3>
+                <p class="pet-card__desc">Lions roam the savannas and grasslands of Africa, hunting and raising cubs in
+                  the pride.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=alligator" class="pet-card">
+              <div class="pet-card__image pet-card__image--alligator"><span class="pet-card__name-tag">Mike</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Chinese Alligator</h3>
+                <p class="pet-card__desc">From nose to tail they are covered in hard scales protecting them in the wild.
+                </p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+            <a href="../zoos/index.html?animal=tiger" class="pet-card">
+              <div class="pet-card__image pet-card__image--tiger"><span class="pet-card__name-tag">Sonja</span></div>
+              <div class="pet-card__info">
+                <h3 class="pet-card__title">Sumatran Tiger</h3>
+                <p class="pet-card__desc">Sumatran tigers are the smallest surviving tiger subspecies found only in
+                  Indonesia.</p>
+                <span class="pet-card__link">View Live Cam <svg viewBox="0 0 20 20" width="14" height="14">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                  </svg></span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="pets__actions">
+          <a href="../zoos/index.html" class="btn btn--outlined">
+            Choose Your Favourite
+            <svg class="btn-arrow" viewBox="0 0 20 20">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pay-feed">
+      <div class="container">
+        <h2 class="section-title section-title--white section-title--left">Pay and Feed</h2>
+        <div class="pay-feed__steps">
+          <div class="pay-feed__step">
+            <span class="pay-feed__number">01</span>
+            <div class="pay-feed__step-content">
+              <div class="pay-feed__step-image pay-feed__step-image--chimp"></div>
+              <div class="pay-feed__step-text">
+                <div class="pay-feed__step-icon">
+                  <svg viewBox="0 0 40 40" width="40" height="40">
+                    <image href="../../assets/icons/heart.svg" width="40" height="40" />
+                  </svg>
+                </div>
+                <h3 class="pay-feed__step-title">Your donation has an impact</h3>
+                <p>Providing our animals with high-quality nutritious diets is just one element of animal care at our
+                  Zoo. We do all the best so that our animals can eat food similar to what they might find in their
+                  natural habitats while ensuring sure they get the right mix of nutrients, proteins, and vitamins to be
+                  happy and healthy. Please help us provide nutritious food for our animals by donating. The generosity
+                  of people like you can help us make sure that our animals enjoy good food that keeps them in great
+                  condition.</p>
+              </div>
+            </div>
+          </div>
+          <div class="pay-feed__step">
+            <span class="pay-feed__number">02</span>
+            <div class="pay-feed__step-content">
+              <div class="pay-feed__step-image pay-feed__step-image--bananas"></div>
+              <div class="pay-feed__step-text">
+                <div class="pay-feed__step-icon">
+                  <svg viewBox="0 0 40 40" width="40" height="40">
+                    <image href="../../assets/icons/money.svg" width="40" height="40" />
+                  </svg>
+                </div>
+                <h3 class="pay-feed__step-title">Make a donation</h3>
+                <p>You can donate through your credit card without any fees. It is easy and safe. We do not keep donors'
+                  personal information or sensitive materials. Choose an amount to give and the pet's name if needed.
+                  One of the most effective ways you can give is by making regular donations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="pay-feed__step">
+            <span class="pay-feed__number">03</span>
+            <div class="pay-feed__step-content">
+              <div class="pay-feed__step-image pay-feed__step-image--fruit"></div>
+              <div class="pay-feed__step-text">
+                <div class="pay-feed__step-icon">
+                  <svg viewBox="0 0 40 40" width="40" height="40">
+                    <image href="../../assets/icons/basket.svg" width="40" height="40" />
+                  </svg>
+                </div>
+                <h3 class="pay-feed__step-title">Bring your food charity — straight to your favorites pets.</h3>
+                <p>After your donation, the animal receives its favorite foods. You can support your favorite animals or
+                  any animal you care about and make your personal impact. Never doubt that your donation can make a
+                  difference even if it is small.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pay-feed__actions">
+          <button type="button" class="btn btn--orange" id="donateNowBtn">
+            Donate Now
+            <svg class="btn-arrow" viewBox="0 0 20 20">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="testimonials__layout">
+          <div class="testimonials__intro">
+            <h2 class="section-title section-title--white section-title--left">What Our<br>Users Think</h2>
+            <p class="testimonials__intro-text">We are continuously striving to improve the experiences of our future
+              guests. Below you can leave your own feedback, or simply view feedback from past clients.</p>
+          </div>
+          <div class="testimonials__slider">
+            <div class="testimonials__grid">
+              <div class="testimonial-card">
+                <div class="testimonial-card__quote"><svg viewBox="0 0 30 24" width="30" height="24">
+                    <path
+                      d="M0 24V14.4C0 4.8 5.4.6 13.2 0l1.2 3C8.4 4.2 6.6 8.4 6.6 12H12v12H0zm16.8 0V14.4C16.8 4.8 22.2.6 30 0l1.2 3C25.2 4.2 23.4 8.4 23.4 12H28.8v12H16.8z"
+                      fill="#00A092" />
+                  </svg></div>
+                <h4 class="testimonial-card__location">New Jersey, June 2020</h4>
+                <p class="testimonial-card__text">I am writing to thank you for your mission is to bring people closer
+                  to nature. Like myself, children were very impressed by the opportunity to explore the life of
+                  incredible animals in real time.</p>
+                <span class="testimonial-card__author">Karen Maithlan</span>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-card__quote"><svg viewBox="0 0 30 24" width="30" height="24">
+                    <path
+                      d="M0 24V14.4C0 4.8 5.4.6 13.2 0l1.2 3C8.4 4.2 6.6 8.4 6.6 12H12v12H0zm16.8 0V14.4C16.8 4.8 22.2.6 30 0l1.2 3C25.2 4.2 23.4 8.4 23.4 12H28.8v12H16.8z"
+                      fill="#00A092" />
+                  </svg></div>
+                <h4 class="testimonial-card__location">Toronto, November 2020</h4>
+                <p class="testimonial-card__text">We so enjoy the ever-evolving selection of animals from around the
+                  globe. THANK YOU for sharing these fascinating animal friends with us so that we may learn and
+                  increase our understanding of the animal kingdom.</p>
+                <span class="testimonial-card__author">Carol Larren</span>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-card__quote"><svg viewBox="0 0 30 24" width="30" height="24">
+                    <path
+                      d="M0 24V14.4C0 4.8 5.4.6 13.2 0l1.2 3C8.4 4.2 6.6 8.4 6.6 12H12v12H0zm16.8 0V14.4C16.8 4.8 22.2.6 30 0l1.2 3C25.2 4.2 23.4 8.4 23.4 12H28.8v12H16.8z"
+                      fill="#00A092" />
+                  </svg></div>
+                <h4 class="testimonial-card__location">London, February 2020</h4>
+                <p class="testimonial-card__text">A fantastic experience for kids and adults alike! If anyone is looking
+                  for an attraction that educates people on wild animals I'd for you! I highly recommend seeing for
+                  yourself the variety of animals on your screen.</p>
+                <span class="testimonial-card__author">C. Stockman</span>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-card__quote"><svg viewBox="0 0 30 24" width="30" height="24">
+                    <path
+                      d="M0 24V14.4C0 4.8 5.4.6 13.2 0l1.2 3C8.4 4.2 6.6 8.4 6.6 12H12v12H0zm16.8 0V14.4C16.8 4.8 22.2.6 30 0l1.2 3C25.2 4.2 23.4 8.4 23.4 12H28.8v12H16.8z"
+                      fill="#00A092" />
+                  </svg></div>
+                <h4 class="testimonial-card__location">Amsterdam, June 2020</h4>
+                <p class="testimonial-card__text">I want to thank you for the amazing idea you find out your comments to
+                  let sort of us see things that we would probably never see on our own. Thank you so many
+                  congratulations on Zoo Online and I'm grateful for it.</p>
+                <span class="testimonial-card__author">Tomas Ray</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__arrows">
+          <div class="slider-arrows">
+            <button type="button" class="slider-arrow slider-arrow--dark testimonials-prev" aria-label="Previous"><svg
+                viewBox="0 0 16 16">
+                <path d="M12 8H4M8 4l-4 4 4 4" />
+              </svg></button>
+            <button type="button" class="slider-arrow slider-arrow--dark testimonials-next" aria-label="Next"><svg
+                viewBox="0 0 16 16">
+                <path d="M4 8h8M8 4l4 4-4 4" />
+              </svg></button>
+          </div>
+        </div>
+        <div class="testimonials__actions">
+          <a href="../contact/index.html" class="btn btn--outlined-white">
+            Leave Feedback
+            <svg class="btn-arrow" viewBox="0 0 20 20">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="care">
+      <div class="container">
+        <h2 class="section-title">Care for the<br>Animals You Love</h2>
+        <p class="section-subtitle">You can help to look after the animals you love with your gift today</p>
+
+        <div class="care__grid">
+          <div class="care__card care__card--large care__card--image-only">
+            <div class="care__card-image care__card-image--koala"></div>
+          </div>
+          <a href="../zoos/index.html?animal=panda" class="care__card">
+            <div class="care__card-image care__card-image--panda-cake"></div>
+            <div class="care__card-info">
+              <p class="care__card-desc">Your $30 could give Lucas a slice of panda cake, made with our secret recipe.
+              </p>
+              <span class="care__card-link">Feed <svg viewBox="0 0 20 20" width="14" height="14">
+                  <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg></span>
+            </div>
+          </a>
+          <a href="../zoos/index.html?animal=tiger" class="care__card">
+            <div class="care__card-image care__card-image--tiger"></div>
+            <div class="care__card-info">
+              <p class="care__card-desc">Your $150 will help to care for Sonja, a Sumatran tiger, for three weeks.</p>
+              <span class="care__card-link">Feed <svg viewBox="0 0 20 20" width="14" height="14">
+                  <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg></span>
+            </div>
+          </a>
+          <a href="../zoos/index.html?animal=lemur" class="care__card">
+            <div class="care__card-image care__card-image--lemur"></div>
+            <div class="care__card-info">
+              <p class="care__card-desc">With your support, we can give Andy his favorite fruits. Especially when it's
+                not fruit season in its natural habitat.</p>
+              <span class="care__card-link">Feed <svg viewBox="0 0 20 20" width="14" height="14">
+                  <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg></span>
+            </div>
+          </a>
+          <a href="../zoos/index.html?animal=eagle" class="care__card">
+            <div class="care__card-image care__card-image--eagle"></div>
+            <div class="care__card-info">
+              <p class="care__card-desc">Sam &amp; Lora have hatched and raised numerous young and will be happy with
+                your help.</p>
+              <span class="care__card-link">Feed <svg viewBox="0 0 20 20" width="14" height="14">
+                  <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg></span>
+            </div>
+          </a>
+        </div>
+        <div class="care__dots" id="careDots">
+          <button type="button" class="care__dot care__dot--active" data-index="0" aria-label="Card 1"></button>
+          <button type="button" class="care__dot" data-index="1" aria-label="Card 2"></button>
+          <button type="button" class="care__dot" data-index="2" aria-label="Card 3"></button>
+          <button type="button" class="care__dot" data-index="3" aria-label="Card 4"></button>
+        </div>
+        <div class="care__actions">
+          <a href="../zoos/index.html" class="btn btn--outlined">
+            Choose Your Favourite
+            <svg class="btn-arrow" viewBox="0 0 20 20">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__logos">
+          <a href="index.html" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/Logo.svg" width="36" height="36" />
+            </svg>
+          </a>
+          <a href="index.html" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/Yem_Digital.svg" width="36" height="36" />
+            </svg>
+          </a>
+          <a href="index.html" class="logo">
+            <svg class="logo__icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <image href="../../assets/icons/rs_school_js_logo.svg" width="36" height="36" />
+            </svg>
+          </a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="nav__list">
+            <div><a href="index.html" class="nav__link">About</a></div>
+            <div><a href="../map/index.html" class="nav__link">Map</a></div>
+            <div><a href="../zoos/index.html" class="nav__link">Zoos</a></div>
+            <div><a href="../contact/index.html" class="nav__link">Contact Us</a></div>
+          </div>
+        </nav>
+
+        <a href="#" class="btn btn--outlined-white footer__donate-btn">
+          Donate for Volunteers
+          <svg class="btn-arrow" viewBox="0 0 20 20">
+            <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="copyright">© 2021 DinaK&nbsp;&nbsp;&nbsp;&nbsp;© Yem Digital&nbsp;&nbsp;&nbsp;&nbsp;© RSSchool</p>
+        <div class="social-icons">
+          <a href="https://www.youtube.com/" class="social-icon social-icon--youtube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 4-8 4z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/" class="social-icon social-icon--instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/" class="social-icon social-icon--facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
